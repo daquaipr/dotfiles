@@ -143,9 +143,6 @@
     ntpd-rs = { 
       enable = true;
     };
-    scx = {
-      enable = true;
-    };
   };
 
   systemd = {
